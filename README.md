@@ -110,8 +110,8 @@ The purpose of this repository is to document the work, share what I learned and
 
 ## Acknowledgements
 
-A big thank you to everyone in the Cookie's Tech Tips 2023 team for their ideas, support and contributions throughout the project.
+A big thank you to everyone in the Cookie's Tech Tips 2023 team for their support and contributions throughout the project, including the DevOps and infrastructure work, automation and image enhancement. All these contributions played an important part in bringing the project together.
 
 Special thanks to Sian Brannan and Chris Cooke for the original idea and for driving the project forward. Thanks also to Chris for his sponsorship and securing the funding that supported the work.
 
-Finally, thanks to everyone who contributed to the wider project, including the DevOps and infrastructure work, automation, and image enhancement. These contributions all played an important part in bringing the project together.
+Finally, thanks to the JWST Helpdesk for their patience in answering all my questions and helping me work through the challenges of processing the data.
