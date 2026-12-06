@@ -2,6 +2,8 @@
 
 # JWST Science Calibration Pipeline
 
+**UNOFFICIAL** personal repo on JWST science data calibration pipeline. It is not affiliated in any way with JWST, NASA, ESA, or CSA. It was developed as part of a collaborative IBM engineering project, but is not an official publication.
+
 ## About the Project
 
 In 2023, we were a team of IBMers from the DevSecOps Practice who spent a year, outside consultancy hours, exploring the James Webb Space Telescope (JWST) Science Calibration Pipeline.
