@@ -1,4 +1,7 @@
-![James Webb Space Telescope](readme_image/jwst.png)
+![James Webb Space Telescope](images/mast-processed-collage.png)
+
+Some of the JWST science images produced during the project: Southern Ring Nebula, Pillars of Creation, Deep Field, Cartwheel Galaxy, Carina Nebula, and Saturn. 
+
 
 # JWST Science Calibration Pipeline
 
